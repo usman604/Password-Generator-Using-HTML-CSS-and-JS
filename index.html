@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator | With Strength Indicator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div id="main-container">
+        <h1>Password Generator</h1>
+
+        <div class="password-container">
+            <p id="password"></p>
+            <div class="copy-icon"><i class="fa-regular fa-copy"></i></div>
+        </div>
+
+        <div class="password-configurations">
+            <div class="form-group">
+                <label for="password-length">Password Length</label>
+                <input type="range" name="password-length" id="password-length" value="12" min="6" max="24">
+            </div>
+
+            <div class="form-group">
+                <label for="uppercase">Include Uppercase</label>
+                <input type="checkbox" name="uppercase" id="uppercase" checked>
+            </div>
+
+            <div class="form-group">
+                <label for="lowercase">Include Lowercase</label>
+                <input type="checkbox" name="lowercase" id="lowercase" checked>
+            </div>
+
+            <div class="form-group">
+                <label for="numbers">Include Numbers</label>
+                <input type="checkbox" name="numbers" id="numbers" checked>
+            </div>
+
+            <div class="form-group">
+                <label for="symbols">Include Symbols</label>
+                <input type="checkbox" name="symbols" id="symbols" checked>
+            </div>
+        </div>
+
+         <button id="generate-btn"><i class="fa-solid fa-key"></i> Generate Password</button>
+
+        <div class="strength-container">
+            <div class="strength-details">
+                <p>Password Strength:</p>
+                <h4 id="strength"></h4>
+            </div>
+
+            <div id="strength-bar">
+                <div id="strenth-line"></div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
